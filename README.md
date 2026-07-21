@@ -246,8 +246,8 @@ Repo: https://github.com/krishita-satish/bharath-bridge
 
 <p align="center">
 
-<a href="https://leetcode.com/u/lokies_1206/">
-  <img src="https://leetcard.jacoblin.cool/lokies_1206?theme=dark&font=Fira%20Code&ext=activity" />
+<a href="https://leetcode.com/u/lokesh_null/">
+  <img src="https://leetcard.jacoblin.cool/lokesh_null?theme=dark&font=Fira%20Code&ext=activity" />
 </a>
 
 </p>
